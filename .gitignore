@@ -1,0 +1,9 @@
+data
+
+interface/.next
+interface/node_modules
+
+workflow/.venv
+
+.DS_Store
+data
